@@ -1,0 +1,14 @@
+SA1 (Source Address 1):
+Địa chỉ node nguồn = PC của bạn. Mỗi thiết bị trong mạng FINS phải có 1 số node duy nhất (0–254).
+→ Thường bạn đặt một số bất kỳ, miễn không trùng với PLC. Ví dụ 0x0A (10).
+
+DA1 (Destination Address 1):
+Địa chỉ node đích = chính PLC. Cái này phải trùng với cấu hình Node Address của cổng Ethernet trong PLC.
+→ Ví dụ PLC bạn config Node = 1 thì để DA1 = 0x01.
+
+DA2 (Destination Address 2):
+Unit number:
+
+Thường 0x00 nếu PLC trực tiếp.
+
+Nếu bạn giao tiếp qua một module phụ (ví dụ: gắn thêm CPU unit khác, hay gắn module giao tiếp riêng) thì DA2 thay đổi theo.

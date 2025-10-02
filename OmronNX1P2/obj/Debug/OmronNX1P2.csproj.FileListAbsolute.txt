@@ -1,0 +1,16 @@
+D:\KimHieu\OmronNX1P2\OmronNX1P2\bin\Debug\OmronNX1P2.exe.config
+D:\KimHieu\OmronNX1P2\OmronNX1P2\bin\Debug\OmronNX1P2.exe
+D:\KimHieu\OmronNX1P2\OmronNX1P2\bin\Debug\OmronNX1P2.pdb
+D:\KimHieu\OmronNX1P2\OmronNX1P2\obj\Debug\OmronNX1P2.csproj.AssemblyReference.cache
+D:\KimHieu\OmronNX1P2\OmronNX1P2\obj\Debug\OmronNX1P2.MainForm.resources
+D:\KimHieu\OmronNX1P2\OmronNX1P2\obj\Debug\OmronNX1P2.Properties.Resources.resources
+D:\KimHieu\OmronNX1P2\OmronNX1P2\obj\Debug\OmronNX1P2.csproj.GenerateResource.cache
+D:\KimHieu\OmronNX1P2\OmronNX1P2\obj\Debug\OmronNX1P2.csproj.CoreCompileInputs.cache
+D:\KimHieu\OmronNX1P2\OmronNX1P2\obj\Debug\OmronNX1P2.exe
+D:\KimHieu\OmronNX1P2\OmronNX1P2\obj\Debug\OmronNX1P2.pdb
+D:\KimHieu\OmronNX1P2\OmronNX1P2\bin\Debug\settings.json
+D:\KimHieu\OmronNX1P2\OmronNX1P2\bin\Debug\HslCommunication.dll
+D:\KimHieu\OmronNX1P2\OmronNX1P2\bin\Debug\Newtonsoft.Json.dll
+D:\KimHieu\OmronNX1P2\OmronNX1P2\bin\Debug\HslCommunication.xml
+D:\KimHieu\OmronNX1P2\OmronNX1P2\bin\Debug\Newtonsoft.Json.xml
+D:\KimHieu\OmronNX1P2\OmronNX1P2\obj\Debug\OmronNX1P2.csproj.CopyComplete
